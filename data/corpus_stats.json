@@ -1,0 +1,369 @@
+{
+  "complete_main_body": {
+    "path": "platonov_fb2_complete_main_body.txt",
+    "characters": 8153523,
+    "unique_characters": 144,
+    "missing_markers": 0,
+    "volumes": [
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-01.fb2",
+        "volume_title": "Том 1. Усомнившийся Макар",
+        "characters": 1065411,
+        "unique_characters": 130,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "От издательства",
+          "А. Битов. Слово о Платонове",
+          "Рассказы 1920-х годов",
+          "Ранние рассказы",
+          "Написанное в соавторстве",
+          "Стихотворения*",
+          "Н. Малыгина. «Быть человеком — редкость и праздник»",
+          "Комментарии",
+          "Выходные данные"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-02.fb2",
+        "volume_title": "Том 2. Эфирный тракт",
+        "characters": 1028072,
+        "unique_characters": 123,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Эфирный тракт*",
+          "Епифанские шлюзы*",
+          "Город Градов*",
+          "Сокровенный человек*",
+          "Ямская слобода*",
+          "Впрок\nБедняцкая хроника*",
+          "Ювенильное море*",
+          "Хлеб и чтение*",
+          "Комментарии",
+          "Выходные данные"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-03.fb2",
+        "volume_title": "Том 3. Чевенгур. Котлован",
+        "characters": 1125518,
+        "unique_characters": 120,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Чевенгур*",
+          "Котлован*",
+          "Комментарии",
+          "Выходные данные"
+        ],
+        "skipped_sections": []
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-04.fb2",
+        "volume_title": "Том 4. Счастливая Москва",
+        "characters": 1188985,
+        "unique_characters": 109,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Счастливая Москва*",
+          "Джан*",
+          "Рассказы",
+          "Комментарии",
+          "Выходные данные"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-05.fb2",
+        "volume_title": "Том 5. Смерти нет!",
+        "characters": 877816,
+        "unique_characters": 95,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Божье дерево (Дерево Родины)",
+          "Дед-солдат",
+          "Неодушевленный враг",
+          "Крестьянин Ягафар",
+          "Старый человек Никодим",
+          "Броня",
+          "Рассказ о мертвом старике",
+          "Одухотворенные люди",
+          "Сампо",
+          "Седьмой человек",
+          "Добрый Кузя",
+          "Иван Толокно — труженик войны\n(В сторону заката солнца)",
+          "Оборона Семидворья",
+          "Маленький солдат",
+          "Верное сердце",
+          "Бой в грозу",
+          "Никодим Максимов",
+          "Домашний очаг",
+          "Голубь и горленка",
+          "Взыскание погибших",
+          "Размышления офицера",
+          "Среди народа (Офицер и крестьянин)",
+          "Девушка Роза",
+          "Пустодушие",
+          "Иван Великий",
+          "Ветер-хлебопашец",
+          "Добрая корова",
+          "Офицер и солдат",
+          "На Горынь-реке",
+          "Прорыв на Запад",
+          "В Могилёве",
+          "В Белоруссии",
+          "На могилах русских солдат",
+          "Три солдата",
+          "Афродита",
+          "Внутри немца",
+          "Страх солдата",
+          "«Челюсть дракона»",
+          "Штурм лабиринта",
+          "Сержант Шадрин",
+          "Полотняная рубаха",
+          "Возвращение",
+          "Житейское дело",
+          "В далёком колхозе",
+          "Свежая вода из колодца",
+          "Из записной книжки"
+        ],
+        "skipped_sections": []
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-06.fb2",
+        "volume_title": "Том 6. Дураки на периферии",
+        "characters": 1068622,
+        "unique_characters": 103,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Пьесы",
+          "Неоконченное",
+          "Киносценарии"
+        ],
+        "skipped_sections": []
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-07.fb2",
+        "volume_title": "Том 7. Сухой хлеб",
+        "characters": 613885,
+        "unique_characters": 96,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Рассказы и сказки",
+          "Неоконченное",
+          "Башкирские народные сказки",
+          "Русские народные сказки"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-08.fb2",
+        "volume_title": "Том 8. Фабрика литературы",
+        "characters": 1185207,
+        "unique_characters": 119,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Литературная критика",
+          "Внутренние рецензии",
+          "Неоконченное",
+          "Публицистика"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      }
+    ]
+  },
+  "author_corpus": {
+    "path": "platonov_fb2_author_corpus.txt",
+    "characters": 7476492,
+    "unique_characters": 136,
+    "missing_markers": 0,
+    "volumes": [
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-01.fb2",
+        "volume_title": "Том 1. Усомнившийся Макар",
+        "characters": 729490,
+        "unique_characters": 123,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Рассказы 1920-х годов",
+          "Ранние рассказы",
+          "Написанное в соавторстве",
+          "Стихотворения*"
+        ],
+        "skipped_sections": [
+          "От издательства",
+          "А. Битов. Слово о Платонове",
+          "Н. Малыгина. «Быть человеком — редкость и праздник»",
+          "Комментарии",
+          "Выходные данные",
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-02.fb2",
+        "volume_title": "Том 2. Эфирный тракт",
+        "characters": 929960,
+        "unique_characters": 105,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Эфирный тракт*",
+          "Епифанские шлюзы*",
+          "Город Градов*",
+          "Сокровенный человек*",
+          "Ямская слобода*",
+          "Впрок\nБедняцкая хроника*",
+          "Ювенильное море*",
+          "Хлеб и чтение*"
+        ],
+        "skipped_sections": [
+          "Комментарии",
+          "Выходные данные",
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-03.fb2",
+        "volume_title": "Том 3. Чевенгур. Котлован",
+        "characters": 983817,
+        "unique_characters": 94,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Чевенгур*",
+          "Котлован*"
+        ],
+        "skipped_sections": [
+          "Комментарии",
+          "Выходные данные"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-04.fb2",
+        "volume_title": "Том 4. Счастливая Москва",
+        "characters": 1087974,
+        "unique_characters": 97,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Счастливая Москва*",
+          "Джан*",
+          "Рассказы"
+        ],
+        "skipped_sections": [
+          "Комментарии",
+          "Выходные данные",
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-05.fb2",
+        "volume_title": "Том 5. Смерти нет!",
+        "characters": 877748,
+        "unique_characters": 95,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Божье дерево (Дерево Родины)",
+          "Дед-солдат",
+          "Неодушевленный враг",
+          "Крестьянин Ягафар",
+          "Старый человек Никодим",
+          "Броня",
+          "Рассказ о мертвом старике",
+          "Одухотворенные люди",
+          "Сампо",
+          "Седьмой человек",
+          "Добрый Кузя",
+          "Иван Толокно — труженик войны\n(В сторону заката солнца)",
+          "Оборона Семидворья",
+          "Маленький солдат",
+          "Верное сердце",
+          "Бой в грозу",
+          "Никодим Максимов",
+          "Домашний очаг",
+          "Голубь и горленка",
+          "Взыскание погибших",
+          "Размышления офицера",
+          "Среди народа (Офицер и крестьянин)",
+          "Девушка Роза",
+          "Пустодушие",
+          "Иван Великий",
+          "Ветер-хлебопашец",
+          "Добрая корова",
+          "Офицер и солдат",
+          "На Горынь-реке",
+          "Прорыв на Запад",
+          "В Могилёве",
+          "В Белоруссии",
+          "На могилах русских солдат",
+          "Три солдата",
+          "Афродита",
+          "Внутри немца",
+          "Страх солдата",
+          "«Челюсть дракона»",
+          "Штурм лабиринта",
+          "Сержант Шадрин",
+          "Полотняная рубаха",
+          "Возвращение",
+          "Житейское дело",
+          "В далёком колхозе",
+          "Свежая вода из колодца",
+          "Из записной книжки"
+        ],
+        "skipped_sections": []
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-06.fb2",
+        "volume_title": "Том 6. Дураки на периферии",
+        "characters": 1068546,
+        "unique_characters": 103,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Пьесы",
+          "Неоконченное",
+          "Киносценарии"
+        ],
+        "skipped_sections": []
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-07.fb2",
+        "volume_title": "Том 7. Сухой хлеб",
+        "characters": 613818,
+        "unique_characters": 95,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Рассказы и сказки",
+          "Неоконченное",
+          "Башкирские народные сказки",
+          "Русские народные сказки"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      },
+      {
+        "file": "C:\\Users\\gpu20\\OneDrive\\Desktop\\Nebius Academy\\LLM Architectures\\PlatonovLM\\fb2\\platonov-ss08-08.fb2",
+        "volume_title": "Том 8. Фабрика литературы",
+        "characters": 1185132,
+        "unique_characters": 119,
+        "missing_markers": 0,
+        "kept_top_level_sections": [
+          "Литературная критика",
+          "Внутренние рецензии",
+          "Неоконченное",
+          "Публицистика"
+        ],
+        "skipped_sections": [
+          "body:notes"
+        ]
+      }
+    ]
+  }
+}
